@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Gift for U Apoorva❤️</title>
+    <style>
+        body {
+            background-color: #fdf2f8; 
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            font-family: 'Georgia', serif;
+            overflow: hidden;
+        }
+
+        /* Lock screen */
+        #lockScreen {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: #ff4d6d;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            z-index: 200;
+            color: white;
+            transition: 0.8s;
+        }
+
+        .heart-icon {
+            font-size: 5rem;
+            cursor: pointer;
+            animation: pulse 1.2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+
+        /* Cards Styling */
+        .card {
+            display: none; 
+            background: white;
+            padding: 2rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            text-align: center;
+            width: 85%;
+            max-width: 400px;
+            position: absolute;
+            animation: slideIn 0.6s ease-out;
+        }
+
+        .header-img {
+            width: 100%;
+            max-width: 300px; 
+            height: auto;
+            border-radius: 10px;
+            margin-bottom: 1rem;
+        }
+
+        @keyframes slideIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .poem-text {
+            line-height: 1.6;
+            color: #444;
+            font-size: 1.05rem;
+            white-space: pre-line; 
+            margin-bottom: 1.5rem;
+        }
+
+        .highlight { color: #ff4d6d; font-weight: bold; }
+
+        button {
+            padding: 12px 25px;
+            border: none;
+            border-radius: 25px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+            font-family: 'Arial', sans-serif;
+        }
+
+        .btn-next { background-color: #ff4d6d; color: white; margin-top: 10px; }
+        #yesBtn { background-color: #ff4d6d; color: white; }
+        #noBtn { background-color: #e0e0e0; color: #555; transition: 0.1s; z-index: 999; }
+        
+        .yay-screen { display: none; flex-direction: column; align-items: center; }
+        .yay-screen img { width: 100%; border-radius: 15px; margin-top: 15px; }
+
+    </style>
+</head>
+<body>
+
+    <div id="lockScreen">
+        <div class="heart-icon" onclick="startStory()">❤️</div>
+        <p>Hi Apoorva, I made something special for you...</p>
+        <p style="font-size: 0.8rem; opacity: 0.8;">(Tap the heart)</p>
+    </div>
+
+    <audio id="storyMusic" loop>
+        <source src="https://www.bgmringtones.com/Rings/Sk%20Remo%20Bgm/download.php?file=The%20Love%20Bug%20Has%20Bitten%20Bgm.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="proposalMusic" loop>
+        <source src="https://www.bgmringtones.com/wp-content/uploads/2025/08/Metro-Love-Proposal-BGM.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="celebrationMusic" loop>
+        <source src="https://www.bgmringtones.com/wp-content/uploads/2025/08/Dude-Interval-BGM.mp3?_=1" type="audio/mpeg">
+    </audio>
+
+    <div class="card" id="page1">
+        <p class="poem-text">
+           What everhappens happens,stop obsessing over the things that u cannot control.
+           life will not go the way u planned and thats ok just learn to accept things .
+           and trust in timing and don’t forget everything happens for a reason.
+           stay positive make the best out of life throw at u .
+           when u frustrated about that things didn’t go the way u planned remember god had a different plan whatever happes happens.
+        </p>
+        <button class="btn-next" onclick="nextPage(1)">Continue...</button>
+    </div>
+
+    <div class="card" id="page2">
+        <p class="poem-text">
+            I know you don’t really like all this,                             
+            maybe because you were never meant for it.
+             But when it comes to you,
+             I can honestly say—I’ve never met anyone like you.
+
+You carry so much positivity,
+there’s an innocent sweetness about you,
+and the most dangerous part—your eyes,
+they stir something deep, without even trying.
+Your voice has its own magic,your presence, its own charm.
+
+
+        </p>
+        <button class="btn-next" onclick="nextPage(2)">Read more...</button>
+    </div>
+
+    <div class="card" id="page3">
+        <p class="poem-text">
+             I know love isn’t your thing,
+and still I’m saying this—
+because I choose you over everything.
+Missing someone like you
+would be the dumbest mistake of my life.
+
+Everything begins with friendship—
+whether it becomes love
+or stays something beautiful.Let’s start slow.
+We’re still young, we have time—to understand each other,
+care for each other,and yes, even fight sometimes.
+        </p>
+        <button class="btn-next" onclick="nextPage(3)">Continue...</button>
+    </div>
+
+    <div class="card" id="page4">
+        <p class="poem-text">
+            None of this was planned.
+It all happened unexpectedly.
+You were never part of my plan—
+and yet, the comfort I found with you,
+I’ve never found anywhere else.
+You make me feel at ease,and maybe that’s why
+I can’t bring myself to let you go.
+
+You are the most beautiful unplanned thing
+that ever happened in my life.
+So let’s take this accident of fate
+and turn it into a once-in-a-lifetime plan 💖
+        </p>
+        <button class="btn-next" onclick="nextPage(4)">Continue...</button>
+    </div>
+
+    <div class="card" id="page5">
+        <p class="poem-text">
+           All I’m asking for is one chance.
+Just one.
+Think beyond your stone heart
+and give me that single chance.
+I’ll show you what it feels like
+when someone truly chooses you.
+
+Just one chance that’s all I need
+to show you who you really are when you’re with me.
+
+And you know what —the greatest battles
+are always fought with the closest people
+
+        </p>
+        <button class="btn-next" onclick="nextPage(5)">Next...</button>
+    </div>
+
+    <div class="card" id="page6">
+        <p class="poem-text">
+            I didn’t fall for you because I needed a relationship,
+or someone to fill an empty space.
+I fell for you because, after a long time,
+my heart finally felt peace—a quiet reassurance,
+like coming home after a long journey.
+
+I fell for your honest, glowing smile
+that changes the whole atmosphere,
+and I fell even deeper for the way you make me feel—
+cherished, valued, and always wanted,
+in a way no one ever has before.
+        </p>
+        <button class="btn-next" onclick="nextPage(6)">Next...</button>
+    </div>
+
+    <div class="card" id="page7">
+        <p class="poem-text">
+           And most importantly—
+naku nuvvu easy ga padoddu,
+because gold that comes easily
+never teaches its true value.
+Test me, turn me around, make me wait,
+use my patience if you must—but in the end, say yes.
+
+You may not be my first love,
+but I swear I want to be your last.
+After you, I won’t even try for anyone else.
+Just give me one chance—that’s all I need.
+
+        </p>
+        <button class="btn-next" onclick="nextPage(7)">Almost there...</button>
+    </div>
+
+    <div class="card" id="page8">
+        <p class="poem-text">
+             I don’t care about the world around us,
+all I care about is you—just you.
+If you truly choose me,
+maybe I could become your destiny.
+
+I can wait for you,I can hold you in your silence,
+and I’ll fight through every wall
+just to reach your heart.
+But will you give me one chance
+to do all of this for you?
+
+        </p>
+        <button class="btn-next" onclick="nextPage(8)">One last thing...</button>
+    </div>
+
+    <div class="card" id="page9">
+        <p class="poem-text">
+             Stop fighting your feelings,
+stop holding them back—
+let them flow,let yourself feel,
+let your heart be real and free.
+
+I may not be a photographer,
+but I can already picture us together—
+starting our moments,collecting memories,
+and turning them into something beautiful.
+        </p>
+        <button class="btn-next" onclick="nextPage(9)">Show Proposal</button>
+    </div>
+
+    <div class="card" id="proposalCard">
+        <img src="https://i.pinimg.com/1200x/4c/9a/f3/4c9af3cd8a766196ea7f18c19439ed61.jpg" alt="Proposal" class="header-img">
+        <h2 style="font-size: 1rem; line-height: 1.4; color: #444;">“I love you, not only for what you are, but for what I am when I am with you.”</h2>
+        <h3 style="color: #ff4d6d;">Dear Apoorva, will you be my valentine?</h3>
+        <div style="display:flex; justify-content:center; gap:15px; margin-top: 10px;">
+            <button id="yesBtn">Yes!</button>
+            <button id="noBtn">No</button>
+        </div>
+    </div>
+
+    <div class="card yay-screen" id="yayScreen">
+        <h1 style="color: #ff4d6d;">YAY! 🎉</h1>
+        <h2 style="color: #ff4d6d;">I Knew, nuvvu yes chepthav ani 😜❤️</h2>
+        <img src="https://media1.tenor.com/m/azwzlVOEKU8AAAAd/f1-movie.gif" alt="Success!">
+    </div>
+
+    <script>
+        const storyMusic = document.getElementById('storyMusic');
+        const proposalMusic = document.getElementById('proposalMusic');
+        const celebrationMusic = document.getElementById('celebrationMusic');
+
+        function startStory() {
+            document.getElementById('lockScreen').style.opacity = '0';
+            setTimeout(() => {
+                document.getElementById('lockScreen').style.display = 'none';
+                document.getElementById('page1').style.display = 'block';
+                storyMusic.play();
+            }, 500);
+        }
+
+        function nextPage(current) {
+            document.getElementById('page' + current).style.display = 'none';
+            if (current === 9) {
+                storyMusic.pause();
+                proposalMusic.play();
+                document.getElementById('proposalCard').style.display = 'block';
+            } else {
+                document.getElementById('page' + (current + 1)).style.display = 'block';
+            }
+        }
+
+        const noBtn = document.getElementById('noBtn');
+        const yesBtn = document.getElementById('yesBtn');
+
+        // Jumping logic for No button
+        noBtn.addEventListener('mouseover', () => {
+            const btnWidth = noBtn.offsetWidth;
+            const btnHeight = noBtn.offsetHeight;
+            
+            // Generate random positions within the visible window area
+            const maxX = window.innerWidth - btnWidth - 20;
+            const maxY = window.innerHeight - btnHeight - 20;
+            
+            const randomX = Math.floor(Math.random() * maxX);
+            const randomY = Math.floor(Math.random() * maxY);
+
+            noBtn.style.position = 'fixed'; // Use fixed to ensure it moves relative to screen
+            noBtn.style.left = randomX + 'px';
+            noBtn.style.top = randomY + 'px';
+        });
+
+        yesBtn.addEventListener('click', () => {
+            proposalMusic.pause();
+            document.getElementById('proposalCard').style.display = 'none';
+            document.getElementById('yayScreen').style.display = 'flex';
+            celebrationMusic.play();
+        });
+    </script>
+</body>
+</html>
